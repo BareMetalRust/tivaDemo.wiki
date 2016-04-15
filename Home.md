@@ -1,13 +1,13 @@
-Cortex-M4 Hello World wiki!
+## Cortex-M4 Hello World wiki!
 
 Here are some notes on running the Cortex-M4 bare metal rust demo from https://github.com/antoinealb/rust-demo-cortex-m]
 
 
 
-1. Download a nightly build from https://www.rust-lang.org/downloads.html
+1. Download a nightly [build](https://www.rust-lang.org/downloads.html)
     * (Used 1.10 nightly build commit-has: 2b6020723115e77ebe94f228c0c9b977b9199c6e commit-data: 2016-04-13)
 
-2. From zinc download ```thumbv7m-none-eabi.json``` and delete the ```“data-type” ...``` line
+2. From zinc download ```thumbv7m-none-eabi.json``` and delete the ```“data-type” ...``` line (See [this](https://github.com/rust-lang/rust/pull/32375) for more info)
 
 3. Build lib core according to the blog post http://antoinealb.net/programming/2015/05/01/rust-on-arm-microcontroller.html
     *Run ```rustc -C opt-level=2 -Z no-landing-pads --target thumbv7m-none-eabi -g rust/src/libcore/lib.rs --out-dir libcore-thumbv7m```
