@@ -19,7 +19,8 @@ Here are some notes on running the Cortex-M4 bare metal rust demo from https://g
     * Run ```mkdir libcore-thumbv7m``` 
     * ```rustc -C opt-level=2 -Z no-landing-pads --target thumbv7m-none-eabi -g rust/src/libcore/lib.rs --out-dir libcore-thumbv7m```
 4. Created and build the `runtime.rs` file as defined in the blog post after commenting outhe line ```“#[lang="stack_exhausted"] extern fn stack_exhausted() {}”```
-5. Checkout the repo https://github.com/antoinealb/rust-demo-cortex-m
+5. Checkout the repo https://github.com/antoinealb/rust-demo-cortex-m4
+    * ```git clone https://github.com/antoinealb/rust-demo-cortex-m4```
 6. cp the core directory (```libcore-thumbv7m```), the ```rust``` directory used to build ```libcore``` and target files we just build (``` runtime.o```, ```runtime.rs```, ```thumbv7m-none-eabi``` to the repo root
 7. Init the ```tivaware``` and ```lm4flash``` submodule but I accidentally checked out the head of the rust repo so make sure you are still using the correct commit.
 8. Follow the build instructions on the repo
