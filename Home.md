@@ -16,7 +16,8 @@ Here are some notes on running the Cortex-M4 bare metal rust demo from https://g
          * Now use the 'commit-hash' to checkout commit that matches you nightly build.
          * ```git checkout ed7c56796ef17f13227a50dc1a72a018b1d5e33f```
          * ```cd ..```
-    * Run ```rustc -C opt-level=2 -Z no-landing-pads --target thumbv7m-none-eabi -g rust/src/libcore/lib.rs --out-dir libcore-thumbv7m```
+    * Run ```mkdir libcore-thumbv7m``` 
+    * ```rustc -C opt-level=2 -Z no-landing-pads --target thumbv7m-none-eabi -g rust/src/libcore/lib.rs --out-dir libcore-thumbv7m```
 4. Created and build the `runtime.rs` file as defined in the blog post after commenting outhe line ```“#[lang="stack_exhausted"] extern fn stack_exhausted() {}”```
 5. Checkout the repo https://github.com/antoinealb/rust-demo-cortex-m
 6. cp the core directory (```libcore-thumbv7m```), the ```rust``` directory used to build ```libcore``` and target files we just build (``` runtime.o```, ```runtime.rs```, ```thumbv7m-none-eabi``` to the repo root
